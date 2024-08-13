@@ -1,4 +1,5 @@
-﻿
+﻿工事中
+
 1. [EasyForgeInstaller.bat](https://github.com/Zuntan03/EasyForge/raw/main/setup/install/EasyForgeInstaller.bat?ver=1) を右クリックから保存して、インストール先のフォルダで実行します。
 	- **`WindowsによってPCが保護されました` と表示されたら、`詳細表示` から `実行` します。**
 1. インストールが終わったら、モデルや LoRA などを準備します。  
