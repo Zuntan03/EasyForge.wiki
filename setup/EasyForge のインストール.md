@@ -5,7 +5,7 @@
 	新しくダウンロードするか、既存の生成環境のフォルダを参照します。
 	- `download/` にある bat ファイルで、モデルや LoRA などをダウンロードします。
 		- `download/Flux-Minimum.bat` で Flux 関連ファイルをダウンロードします。
-		- `download/SDXL-Minimum.bat` で SDXL 関連ファイルをダウンロードします。
+		- `download/Sdxl-Minimum.bat` で SDXL 関連ファイルをダウンロードします。
 	- `setup/Link-stable-diffusion-webui.bat` に既存の A1111 や Forge のフォルダをドラッグ＆ドロップすると、モデルや LoRA などのデフォルトのフォルダを参照します。
 	- `setup/Link-EasySdxlWebUi.bat` に既存の EasySdxlWebUi のフォルダをドラッグ＆ドロップすると、モデルや LoRA などのフォルダを参照します。
 	- `setup/link/` にある bat ファイルにフォルダをドラッグ＆ドロップすると、モデルや LoRA といったフォルダ単位で参照できます。
