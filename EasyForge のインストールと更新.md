@@ -57,7 +57,7 @@ EasyForge 上では既存環境のモデルや LoRA はサブフォルダに入�
 1. Flux や SDXL を利用するための最低限のファイルを `download/Flux-Minimum.bat` や `download/Sdxl-Minimum.bat` でダウンロードします。
 1. **`Forge.bat` で EasyForge を起動して、`Settings`-`Civitai Helper` の `API key for authenticating with Civitai.` に Civitai の API キーを貼り付けて `Apply settings` します。**
 	- API キーの取得方法は [こちら](https://github.com/zixaphir/Stable-Diffusion-Webui-Civitai-Helper/wiki/Civitai-API-Key)、API キーを取得できるアカウントページは[こちら](https://civitai.com/user/account)（下から 2番目の `API Keys`）。  
-	![](./i/CivitaiApiKey.png)
+	![](./setup/CivitaiApiKey.png)
 1. Flux や SDXL を利用するためのオススメファイルを `download/Flux-Recommended.bat` や `download/Sdxl-Recommended.bat` でダウンロードします。
 1. EasyForge の `Civitai Helper` で `Scan Models for Civitai`-`Scan` すると、Civitai にあるモデルや LoRA のアイコン画像やトリガーワードなどのメタ情報をダウンロードします。
 
