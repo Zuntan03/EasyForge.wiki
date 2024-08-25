@@ -72,7 +72,6 @@ EasyForge 上では既存環境のモデルや LoRA はサブフォルダに入�
 
 - UI の日本語化は `Settings`-`User Interface`-`Localization` を `ja_JP` にして、`Apply settings` と `Reload UI` です。
 - Forge 起動時の UI の値・状態は、`Settings`-`Defaults` の `View changes` で変更を確認して、`Apply` で保存できます。
-	- `Settings` 左上の絞り込み欄に `'v` と入力すると、簡単にアクセスできます。
 
 ## EasyForge の更新
 
