@@ -9,7 +9,7 @@
 - アバストなどのウィルスチェックソフトが有効だと、インストールに失敗する場合があります。
 - Windows PC の管理者権限がないと、インストールに失敗する場合があります。
 - VPN を利用していると、インストールに失敗する場合があります。
-- プロキシ環境でインストールに失敗する場合は、[Git for Windows](https://gitforwindows.org/) と [Python 3.10.6](https://www.python.org/ftp/python/3.10.6/python-3.10.6-amd64.exe)(または 3.10.x) を [パスを通してインストール](https://github.com/Zuntan03/SdWebUiTutorial/blob/main/_/doc/SdWebUiInstall/SdWebUiInstall.md#git-for-windows-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) して、EasyForge を再インストールします。
+- プロキシ環境でインストールに失敗する場合は、[Git for Windows](https://gitforwindows.org/) と [Python 3.10.6](https://www.python.org/ftp/python/3.10.6/python-3.10.6-amd64.exe)（または 3.10.x）を [パスを通してインストール](https://github.com/Zuntan03/SdWebUiTutorial/blob/main/_/doc/SdWebUiInstall/SdWebUiInstall.md#git-for-windows-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB) して、EasyForge を再インストールします。
 
 ## 既存の画像生成環境のモデルや LoRA を利用する
 
@@ -19,20 +19,21 @@
 EasyForge で既存の画像生成環境（既存環境）のモデルや LoRA を利用する方法には、リンクと参照の 2種類があります。  
 
 リンクは EasyForge のモデルや LoRA のフォルダ自体を、既存環境のモデルや LoRA のフォルダに置き換えます。  
-EasyForge 上で既存環境と同じようにモデルや LoRA 扱えますが、Flux 用のモデルや LoRA を既存環境側に保存することになります。
+EasyForge で既存環境と同じようにモデルや LoRA を扱えますが、Flux 用のモデルや LoRA を既存環境に保存することになります。
 
-参照は EasyForge のモデルや LoRA のフォルダの中に、既存環境のモデルや LoRA を参照するフォルダを新たに追加します。
-EasyForge 上では既存環境のモデルや LoRA はサブフォルダに入っている扱いになりますが、Flux 用のモデルや LoRA を EasyForge 側に分離して保存できます。
+参照は EasyForge のモデルや LoRA のフォルダの中に、既存環境のモデルや LoRA を参照するフォルダを新たに追加します。  
+EasyForge 上では既存環境のモデルや LoRA はサブフォルダにある扱いになりますが、Flux 用のモデルや LoRA を EasyForge 側に保存できます。
+既存環境に Flux のデータを混ぜたくない場合にご利用ください。
 
 ### [EasySdxlWebUi](https://github.com/Zuntan03/EasySdxlWebUi) をご利用の場合
 
-1. EasySdxlWebUi のインストール先フォルダ（`SdxlWebUi-forge.bat` ファイルがあるフォルダ）を、以下の bat にドラッグ＆ドロップします。
+1. EasySdxlWebUi のインストール先のフォルダ（`SdxlWebUi-forge.bat` ファイルがあるフォルダ）を、以下の bat にドラッグ＆ドロップします。
 	- リンクするなら `setup/Link-EasySdxlWebUi.bat`
 	- 参照するなら `setup/Ref-EasySdxlWebUi.bat`
 
 ### [A1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) や [Forge 安定版](https://github.com/lllyasviel/stable-diffusion-webui-forge/discussions/849)をご利用の場合
 
-1. インストール先フォルダ（`stable-diffusion-webui` や `stable-diffusion-webui-forge`）を、以下の bat にドラッグ＆ドロップします。
+1. インストール先のフォルダ（`stable-diffusion-webui` や `stable-diffusion-webui-forge`）を、以下の bat にドラッグ＆ドロップします。
 	- リンクするなら `setup/Link-stable-diffusion-webui.bat`
 	- 参照するなら `setup/Ref-stable-diffusion-webui.bat`
 
@@ -46,7 +47,7 @@ EasyForge 上では既存環境のモデルや LoRA はサブフォルダに入�
 
 ### リンクと参照の TIPS
 
-- **参照したフォルダの名前が長くて UI に収まらない場合は、参照しているフォルダの名前を 1~3文字の短い名前に変更してください。**
+- **参照したフォルダの名前が長くて UI に収まらない場合は、参照しているフォルダの名前を短い名前に変更してください。**
 - リンク先にフォルダが存在していた場合は、フォルダ名に日時を追加してバックアップしています。
 	- リンク前にモデルや LoRA を保存していた場合は、バックアップから移動してください。
 
