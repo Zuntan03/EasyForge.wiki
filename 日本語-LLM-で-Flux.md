@@ -16,8 +16,9 @@ EasyForge に ComfyUI をワンクリックで追加して、日本語 LLM に�
 2. インストール先フォルダにある `ComfyUI.bat` を実行します。
 3. ComfyUI が起動したら `ComfyUI-Workflow/01-日本語LLMでFlux.json` をドラッグ＆ドロップします。
 4. メニューの `Queue Prompt` で画像を生成します。  
+**生成時にエラーが出ても、もう一度 `Queue Prompt` すると正常に生成される場合があります。**  
 ![](./ComfyLlm/queue_prompt.png)
-   - メニューは画面右上の `☰` で表示します。
+   - メニューがない場合は、画面右上の `☰` で表示します。
 
 ### トラブルシューティング
 
@@ -44,13 +45,13 @@ EasyForge に ComfyUI をワンクリックで追加して、日本語 LLM に�
 ![](./ComfyLlm/translate.png)
 - `画像生成のモデル` でモデルを選択できます。  
 ![](./ComfyLlm/model.png)
-  - セミリアルな画像生成を試す場合は、`画像生成のモデル` で `MythP0rt-x07-8step-Q4_K_S` を選択して、`基本プロンプト` に `MythP0rt` を追加します。  
-  - アニメな画像生成を試す場合は、`画像生成のモデル` で `fca_style-v33-x07-8step-Q4_K_S` を選択して、`基本プロンプト` に `fca_style` を追加します。  
+  - セミリアルな画像生成を試す場合は、`画像生成のモデル` で `MythP0rt-x08-8step-Q4_K_S` を選択して、`基本プロンプト` に `MythP0rt` を追加します。  
+  - アニメな画像生成を試す場合は、`画像生成のモデル` で `fca_style-v33-x10-8step-Q4_K_S` を選択して、`基本プロンプト` に `fca_style` を追加します。  
 - PC の処理能力に余裕があれば軽量の `Q4_K_S` ではなく、高精度な `Q8_0` を使用したほうが、手などの破綻が少なくなる気がします。
-  - 気に入ったモデルの `Q8_0` のモデルは、`download/Stable-diffusion/Flux*/` にある `*.bat` でダウンロードできます。
+  - 気に入ったモデルの `Q8_0` のモデルは、`download/Stable-diffusion/` 以下にある `*.bat` でダウンロードできます。
 - NSFW を試す場合は `download/ComfyUI-Nsfw.bat` で NSFW 関連ファイルをダウンロードします。
-  - **`LLM プロンプト生成` の `model` を NSFW に強い `Vecteus-v1-Q5_K_M` に変更します。**
-    - `LLM 和訳` の `model` も同様に変更するとメモリを節約できますが、和訳精度は `Llama-3.1-8B-EZO-1.1-it-Q4_K_M` の方が高そうです。
+  - **`LLM モデル` を NSFW に強い `Vecteus-v1-Q5_K_M` に変更します**（NSFW 以外の精度は落ちます）。  
+![](./ComfyLlm/llm_nsfw.png)
   - リアル NSFW を試すなら `iNiverseFluxV11-8step-Q4_K_S` を選択します。  
   - アニメ NSFW を試すなら `iNiverseV11x05-FCAnimeV33x05-8step-Q4_K_S` を選択して、`基本プロンプト` に `fca_style anime` を追加します。
 - `Queue Prompt` の下にある `Extra options` で永続生成や、指定回数生成や、変更に応じた生成ができます。
