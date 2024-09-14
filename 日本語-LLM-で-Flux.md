@@ -51,7 +51,7 @@ EasyForge に ComfyUI をワンクリックで追加して、日本語 LLM に�
 - PC の処理能力に余裕があれば軽量の `Q4_K_S` ではなく、高精度な `Q8_0` を使用したほうが、手などの破綻が少なくなる気がします。
   - 気に入ったモデルの `Q8_0` のモデルは、`download/Stable-diffusion/` 以下にある `*.bat` でダウンロードできます。
 - NSFW を試す場合は `download/ComfyUI-Nsfw.bat` で NSFW 関連ファイルをダウンロードします。
-  - **`LLM モデル` を NSFW に強い `Vecteus-v1-Q5_K_M` に変更します**（NSFW 以外の精度は落ちます）。  
+  - **`LLM モデル` を NSFW に強い `Vecteus-v1-Q4_K_M` に変更します**（NSFW 以外の精度は落ちます）。  
 ![](./ComfyLlm/llm_nsfw.png)
   - リアル NSFW を試すなら `iNiverseFluxV11-8step-Q4_K_S` を選択します。  
   - アニメ NSFW を試すなら `iNiverseV11x05-FCAnimeV33x05-8step-Q4_K_S` を選択して、`基本プロンプト` に `fca_style anime` を追加します。
