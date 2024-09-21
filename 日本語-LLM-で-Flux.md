@@ -15,22 +15,21 @@ EasyForge に ComfyUI をワンクリックで追加して、日本語 LLM に�
 導入済みの場合は `Update.bat` で更新します。
 2. インストール先フォルダにある `ComfyUI.bat` を実行します。
 3. ComfyUI が起動したら `ComfyUI-Workflow/01-日本語LLMでFlux.json` をドラッグ＆ドロップします。
-4. メニューの `Queue Prompt` で画像を生成します。  
-**生成時にエラーが出ても、もう一度 `Queue Prompt` すると正常に生成される場合があります。**  
+4. 画面右上の `Queue` で画像を生成します。  
+**生成時にエラーが出ても、もう一度 `Queue` すると正常に生成される場合があります。**  
 ![](./ComfyLlm/queue_prompt.png)
-   - メニューがない場合は、画面右上の `☰` で表示します。
 
-### トラブルシューティング
+<!-- ### トラブルシューティング
 
 #### 起動時にインストール済みのカスタムノードの読み込みに失敗する
 
 1. 起動時にインストール済みのカスタムノードの読み込みに失敗する場合があります。  
 ![](./ComfyLlm/missing_node_types.png)
-2. メニューの `Manager` から、`Cutom Nodes Manager` を起動します。  
+2. 画面上の `Manager` から、`Cutom Nodes Manager` を起動します。  
 ![](./ComfyLlm/custom_noees_mangager.png)  
 他の人のワークフロー読み込みで未インストールのカスタムノードがある場合は、ひとつ下の `Install Missing Custom Nodes` でインストールします。  
 1. `Filter` を `Installed` にして、`IMPORT FAILED` の `Try fix` で修正を試みます。
-![](./ComfyLlm/try_fix.png)
+![](./ComfyLlm/try_fix.png) -->
 
 ### お試し Tips
 
@@ -55,9 +54,12 @@ EasyForge に ComfyUI をワンクリックで追加して、日本語 LLM に�
 ![](./ComfyLlm/llm_nsfw.png)
   - リアル NSFW を試すなら `iNiverseFluxV11-8step-Q4_K_S` を選択します。  
   - アニメ NSFW を試すなら `iNiverseV11x05-FCAnimeV33x05-8step-Q4_K_S` を選択して、`基本プロンプト` に `fca_style anime` を追加します。
-- `Queue Prompt` の下にある `Extra options` で永続生成や、指定回数生成や、変更に応じた生成ができます。
+<!-- - `Queue Prompt` の下にある `Extra options` で永続生成や、指定回数生成や、変更に応じた生成ができます。
   - `View Queue` で生成の中断ができます。  
-![](./ComfyLlm/queue_option.png)
+![](./ComfyLlm/queue_option.png) -->
+- `画像からプロンプト生成` で画像から生成したプロンプトで画像を生成できます。
+  - `プロンプト生成用の画像` に参考にしたい画像をドラッグ＆ドロップしてください。  
+![](./ComfyLlm/img_prompt.png)
 
 ## モデルや LoRAの追加
 
@@ -78,7 +80,7 @@ ComfyUI のワークフローでは GGUF のモデルを使用しますが、Civ
 GGUF はファイル名に `Q8_0`, `Q6_K`, `Q4_K_S`, `Q4_0` などの付いた、拡張子が `*.gguf` のファイルです。  
 GGUF が配布されていない場合は `flux_tool/ConvertGguf.bat` を実行して、`fp16` や `fp8` のモデルをドラッグ＆ドロップすると GGUF に変換できる可能性があります。
 
-## プロンプト
+<!-- ## プロンプト
 
 プロンプトの入力欄は英文そのままの `基本プロンプト` と、日本語で指示できる `LLM プロンプト` の 2種類があります。  
 それぞれ上下にテキストエリアがあり、上の欄にプロンプトを入力します。  
@@ -90,7 +92,7 @@ GGUF が配布されていない場合は `flux_tool/ConvertGguf.bat` を実行�
 - `LLM プロンプト` では画像の見た目を書き連ねる（例：黒い髪と目をした…）ことも、より抽象的な指示（例：サイバーパンク富嶽三十六景）でプロンプトを生成することもできます。
 - `基本プロンプト` と `LLM プロンプト` の両方を使うのか、どちらかのみを使うのかを指定できます。  
 	- 気に入った `LLM プロンプト` の出力を `基本プロンプト` にコピペして、`基本プロンプト` のみを使用するといった使い方ができます。  
-![](./ComfyLlm/select_prompt.png)
+![](./ComfyLlm/select_prompt.png) -->
 
 ## 基本的なパラメータ
 
