@@ -14,7 +14,7 @@ EasyForge に ComfyUI をワンクリックで追加して、日本語 LLM に�
 1. [EasyForge をインストール](https://github.com/Zuntan03/EasyForge/wiki/EasyForge-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A8%E6%9B%B4%E6%96%B0) します。  
 導入済みの場合は `Update.bat` で更新します。
 2. インストール先フォルダにある `ComfyUI.bat` を実行します。
-3. ComfyUI が起動したら `ComfyUI-Workflow/01-日本語LLMでFlux.json` をドラッグ＆ドロップします。
+3. ComfyUI が起動したら `ComfyUI-Workflow/Flux/01-日本語LLMでFlux.json` をドラッグ＆ドロップします。
 4. 画面右上の `Queue` で画像を生成します。  
 **生成時にエラーが出ても、もう一度 `Queue` すると正常に生成される場合があります。**  
 ![](./ComfyLlm/queue_prompt.png)
@@ -80,7 +80,7 @@ ComfyUI のワークフローでは GGUF のモデルを使用しますが、Civ
 GGUF はファイル名に `Q8_0`, `Q6_K`, `Q4_K_S`, `Q4_0` などの付いた、拡張子が `*.gguf` のファイルです。  
 GGUF が配布されていない場合は `flux_tool/ConvertGguf.bat` を実行して、`fp16` や `fp8` のモデルをドラッグ＆ドロップすると GGUF に変換できる可能性があります。
 
-<!-- ## プロンプト
+## プロンプト
 
 プロンプトの入力欄は英文そのままの `基本プロンプト` と、日本語で指示できる `LLM プロンプト` の 2種類があります。  
 それぞれ上下にテキストエリアがあり、上の欄にプロンプトを入力します。  
@@ -92,7 +92,7 @@ GGUF が配布されていない場合は `flux_tool/ConvertGguf.bat` を実行�
 - `LLM プロンプト` では画像の見た目を書き連ねる（例：黒い髪と目をした…）ことも、より抽象的な指示（例：サイバーパンク富嶽三十六景）でプロンプトを生成することもできます。
 - `基本プロンプト` と `LLM プロンプト` の両方を使うのか、どちらかのみを使うのかを指定できます。  
 	- 気に入った `LLM プロンプト` の出力を `基本プロンプト` にコピペして、`基本プロンプト` のみを使用するといった使い方ができます。  
-![](./ComfyLlm/select_prompt.png) -->
+![](./ComfyLlm/select_prompt.png)
 
 ## 基本的なパラメータ
 
