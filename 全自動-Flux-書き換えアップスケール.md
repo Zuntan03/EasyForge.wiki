@@ -21,7 +21,7 @@ Pony などの生成画像や、写真もアップスケールできます。
 2. `画像の読み込み` にアップスケールしたい画像を Drag & Drop などで読み込みます。  
 ![](./ComfyUpscale/LoadImg.png)
 3. 画面右上の `Queue` でアップスケールします。
-	- `タイルサイズ` を `2:1024` から `1:768` にすると、生成時間が長くなりますが、よりキレイになります。  
+	- `タイルサイズ` を `2:1024` から `1:768` にすると、生成時間は倍増しますが高精細になります（`768` のタイルを `1024` に拡大しつつ書き換えます）。  
 ![](./ComfyUpscale/Queue.png)
 
 
@@ -45,7 +45,7 @@ Pony などの生成画像や、写真もアップスケールできます。
 
 ![](./ComfyUpscale/Diff.webp)
 
-## ワークフロー付き元画像
+## 元画像
 
 生成画像のプロンプトは「`a photo of a lady in the shibuya city of tokyo.`」のみ。  
 
@@ -54,7 +54,7 @@ Pony などの生成画像や、写真もアップスケールできます。
 |![](./ComfyUpscale/Shibuya1Orig.webp)|![](./ComfyUpscale/Shibuya2Orig.webp)|![](./ComfyUpscale/ShibuyaPhotoOrig.webp)<br>写真なのでワークフローなし|
 |:-:|:-:|:-:|
 
-## ワークフロー付きアップスケール画像
+## アップスケール画像
 
 |![](./ComfyUpscale/Shibuya1.webp)|![](./ComfyUpscale/Shibuya2.webp)|![](./ComfyUpscale/ShibuyaPhoto.webp)|
 |:-:|:-:|:-:|
